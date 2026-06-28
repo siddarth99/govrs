@@ -1,0 +1,8 @@
+# Build artifacts
+/build/
+/third_party/
+/bin/
+/bridge/build/
+
+# OS / editor
+.DS_Store
